@@ -1,0 +1,12 @@
+# IDE metadata
+.metadata/
+.claude/
+.ads/
+
+# Build outputs
+TriCore Debug (TASKING)/
+Configurations/
+
+# OS files
+Thumbs.db
+.DS_Store
