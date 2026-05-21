@@ -59,4 +59,7 @@ void DrvGtmTimer_Init(void)
     cfg.interrupt.isrPriority    = DRVGTMTIMER_ISR_PRIORITY;
 
     IfxGtm_Tom_Pwm_init(&s_timer, &cfg);
+
+    /* B에는 DrvPwm이 없으므로 여기서 직접 FXCLK 활성화 */
+    IfxGtm_Cmu_enableClocks(gtm, IFXGTM_CMU_CLKEN_FXCLK);
 }
